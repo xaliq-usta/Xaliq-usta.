@@ -1,0 +1,2 @@
+# Xaliq-usta.
+Salam 
